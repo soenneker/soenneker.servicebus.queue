@@ -45,7 +45,7 @@
 
     <ItemGroup>
         <PackageReference Include="Soenneker.Extensions.Task" Version="11.0.151" />
-        <PackageReference Include="Soenneker.ServiceBus.Admin" Version="11.0.1772" />
-        <PackageReference Include="Soenneker.ServiceBus.Client" Version="11.0.1760" />
+        <PackageReference Include="Soenneker.ServiceBus.Admin" Version="11.0.1773" />
+        <PackageReference Include="Soenneker.ServiceBus.Client" Version="11.0.1761" />
     </ItemGroup>
 </Project>
